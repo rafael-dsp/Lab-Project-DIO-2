@@ -170,7 +170,7 @@ A função `main()` possui o mesmo funcionamento apresentado anteriormente, send
 
 Ao final do código, é utilizada a mesma condição da etapa de criptografia que verifica se o script está sendo executado diretamente. 
 
-[!Função principal(Main)](.images/main-funcao.png)
+[!Função principal(Main)](./images/main-funcao.png)
 
 
 **Execução do script**
