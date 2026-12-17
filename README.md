@@ -229,7 +229,7 @@ Em seguida, foi criada uma lista contendo as teclas que serão ignoradas durante
 
 Essa lista permite definir quais entradas não devem fazer parte do registro, evitando armazenar determinadas teclas durante o experimento.
 
-[!Definição das teclas ignoradas](.images/key-ignorar.png)
+[!Definição das teclas ignoradas](./images/key-ignorar.png)
 
 **3. Função de tratamento das teclas (****`on_press`****)**
 
@@ -239,7 +239,7 @@ Ela identifica o tipo de tecla pressionada e define como cada evento será repre
 
 Teclas convencionais, como letras e números, possuem caracteres associados e podem ser representadas normalmente. Já teclas especiais, como Enter e Espaço, possuem representações próprias, exigindo um tratamento específico para diferenciá-las.
 
-[!Função de tratamento das teclas](.images/on-press.png)
+[!Função de tratamento das teclas](./images/on-press.png)
 
 **4. Execução contínua do script**
 
